@@ -1,13 +1,13 @@
 Welcome to the Strint tool wiki!
 
 ##Architecture
-[Architecture]()
+[Architecture](architecture)
 
 ###USER STORIES:
 
 
 ###OTHER DOCUMENTS:
-- [Domain Model]()
-- [Relational Model]()
+- [Domain Model](domainModel)
+- [Relational Model](relationalModel)
 - [Instalation Diagram](InstalationDiagram)
 - [Open Questions](OpenQuestions)
