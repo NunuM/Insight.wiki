@@ -8,6 +8,6 @@ Welcome to the Strint tool wiki!
 
 ###OTHER DOCUMENTS:
 - [Domain Model](domainModel)
-- [Relational Model](relationalModel)
+- [Relational Model](Relational Model)
 - [Instalation Diagram](InstalationDiagram)
 - [Open Questions](OpenQuestions)
