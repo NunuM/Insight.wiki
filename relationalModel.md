@@ -1,0 +1,1 @@
+![Relational Model](http://s17.postimg.org/wwkwnijfj/image.png)
