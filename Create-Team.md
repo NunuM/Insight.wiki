@@ -1,0 +1,1 @@
+As mentioned in create project US, the user must set up, at least, one team.
