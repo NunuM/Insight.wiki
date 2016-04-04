@@ -1,7 +1,7 @@
 Welcome to the Strint tool wiki!
 
 ##Architecture
-[Architecture](architecture)
+[Architecture](http://s17.postimg.org/dcsh2ko6n/arch.png)
 
 ###USER STORIES:
 
